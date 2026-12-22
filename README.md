@@ -1,31 +1,51 @@
-<h1 align="center">Muhammad Saad</h1><p align="center">
-  <strong>Software Engineer</strong> &nbsp;·&nbsp; Lahore, Pakistan<br>
-  <a href="https://www.linkedin.com/in/m-saad-dev/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:m.saad.dev1@gmail.com">Email</a>
-</p>I build web applications and developer tools. Across two full-stack internships, I worked on React interfaces, Node.js APIs, and MongoDB schemas. My current focus is backend reliability and DevOps.
-Selected projects
-NetPulse  ·  Live demo  ·  40+ backend tests
+<p align="center">
+  <img src="./saad-banner.png" width="100%" alt="Muhammad Saad — Software Engineer in Lahore, Pakistan">
+</p>
 
-Monitors uptime and response times. When a service recovers but is still slow, NetPulse closes the outage and opens a latency warning.
+<p align="center">
+  <a href="https://www.linkedin.com/in/m-saad-dev/"><img src="./saad-linkedin.png" alt="LinkedIn" width="128"></a>
+  &nbsp;
+  <a href="mailto:m.saad.dev1@gmail.com"><img src="./saad-email.png" alt="Email Muhammad Saad" width="106"></a>
+</p>
 
-CodeSentinel AI  ·  Review logic
+I build web applications and developer tools with **React**, **Node.js**, and **FastAPI**. During two full-stack internships, I worked on React interfaces, REST APIs, and MongoDB schemas. I’m especially interested in backend reliability and DevOps.
 
-Reviews pull requests and posts inline feedback on GitHub. It stores a hash of each file’s changes in PostgreSQL to avoid reviewing the same changes twice, even after a restart.
+## Tech stack
 
-Shop.co  ·  Live demo
+<p align="center">
+  <img src="./saad-languages.png" width="338" alt="JavaScript, TypeScript, Python, Java and C++">
+  <img src="./saad-tools.png" width="338" alt="React, Node.js, FastAPI, Git and Docker">
+</p>
 
-A MERN storefront with guest checkout and an admin dashboard. The store tracks stock separately for each size and color.
+**Languages** · JavaScript, TypeScript, Python, **Java**, **C++**, SQL<br>
+**Web & APIs** · React, Next.js, Node.js, Express, FastAPI<br>
+**Databases** · PostgreSQL, MySQL, MongoDB<br>
+**Testing & deployment** · Node.js test runner, Postman, Git, Docker, Nginx, Vercel
 
-Readers’ Haven  ·  Team lead
+## Featured projects
 
-I led a team of six through the v2.0 release. Our multi-stage Docker build compiles the site with Node.js and packages the static files with Nginx.
-Tech stack
-Languages   JavaScript, TypeScript, Python, Java, C++, SQL
+<h3><img src="./saad-pulse.png" width="28" align="absmiddle" alt=""> &nbsp;<a href="https://github.com/saaddev2004/NetworkQualityMonitor">NetPulse</a></h3>
 
-Web & APIs   React, Next.js, Node.js, Express, FastAPI
+NetPulse monitors uptime and response times. If a service comes back online but still responds slowly, it closes the outage and opens a separate latency warning.
 
-Databases   PostgreSQL, MySQL, MongoDB
+[Live demo](https://netpulse-frontend-nine.vercel.app/) · [40+ backend tests](https://github.com/saaddev2004/NetworkQualityMonitor#testing-and-verification)
 
-Testing & deployment   Node.js test runner, Postman, Docker, Nginx, Vercel
-Currently building
-ScrapIt is my final-year project at the University of Central Punjab. I’m designing and building a mobile marketplace where sellers can compare dealer rates and arrange scrap pickups with local riders.
+<h3><img src="./saad-review.png" width="28" align="absmiddle" alt=""> &nbsp;<a href="https://github.com/saaddev2004/codesentinel-ai">CodeSentinel AI</a></h3>
+
+CodeSentinel reviews pull requests and posts inline feedback on GitHub. It stores a hash of each file’s changes in PostgreSQL so it can skip duplicate reviews, even after a restart.
+
+[See how duplicate reviews are prevented](https://github.com/saaddev2004/codesentinel-ai/commit/965f8221db52fe38d8846b7b02be1b668f7e5ab9)
+
+<h3><img src="./saad-store.png" width="28" align="absmiddle" alt=""> &nbsp;<a href="https://github.com/saaddev2004/shop.co">Shop.co</a></h3>
+
+A MERN storefront with guest checkout and an admin dashboard. Each size and color combination has its own stock count.
+
+[Live demo](https://shopco-pi-one.vercel.app/)
+
+<h3><img src="./saad-books.png" width="28" align="absmiddle" alt=""> &nbsp;<a href="https://github.com/l1f23bsse0177/readers-haven-library">Readers’ Haven</a></h3>
+
+I led a team of six through the v2.0 release. Our multi-stage Docker build compiles the site with Node.js and ships the static files in an Nginx image.
+
+## Currently building
+
+**ScrapIt** is my final-year project at the University of Central Punjab. I’m building a mobile marketplace where sellers can compare scrap dealers’ rates and arrange pickups with local riders.
