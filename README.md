@@ -19,8 +19,8 @@ Scheduled HTTP and ICMP checks track website and server uptime. If a service com
 This GitHub App flags potential bugs on changed lines in pull requests. It stores change hashes in PostgreSQL to skip repeat AI reviews of unchanged files, even after a restart.<br>
 *Python · FastAPI · Next.js · TypeScript · PostgreSQL · Groq API*
 
-**[Shop.co](https://github.com/saaddev2004/shop.co)** · [Live demo](https://shopco-pi-one.vercel.app/)<br>
-I built a storefront with guest checkout and an admin dashboard for managing orders and tracking stock by size and color.<br>
+**[LOOMFORM](https://github.com/saaddev2004/loomform)** · [Live demo](https://loomform.vercel.app/)<br>
+I built an online clothing store with guest checkout. When shoppers select a color, the gallery and available sizes update to match. Store managers use the admin dashboard to track orders and manage stock by size and color.<br>
 *React · Node.js · Express · MongoDB*
 
 **[Readers’ Haven](https://github.com/l1f23bsse0177/readers-haven-library)** · Team lead<br>
